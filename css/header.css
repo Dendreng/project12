@@ -1,0 +1,17 @@
+.article{
+    border: 10px solid blue;
+    background-color: pink;
+    margin: 40px;
+    width: 500px;
+    box-shadow: 10px 20px 5px gray;
+}
+
+header{
+    height: 1500px;
+    background-color: lightgreen;
+    background-image: url('../images/kongkal.jpg');
+    background-repeat: no-repeat;
+    /* background-size: cover; */
+    background-position: center;
+
+}
